@@ -14,13 +14,13 @@ function grain([r, g, b], strength, threshold = 0.68) {
 }
 
 const modes = {
-  light: { sand: grain([120, 88, 45], 0.55) },
-  dark: { sand: grain([225, 190, 125], 0.3) }
+  light: { specks: grain([120, 88, 45], 0.55) },
+  dark: { specks: grain([225, 190, 125], 0.3) }
 };
 
 let css = fs.readFileSync(theme, 'utf8');
-for (const [mode, { sand }] of Object.entries(modes)) {
-  css = css.replace(new RegExp(`(\\.theme-${mode} \\{[\\s\\S]*?)  --dusty-sand: .*\\n`), `$1  --dusty-sand: ${sand};\n`);
+for (const [mode, { specks }] of Object.entries(modes)) {
+  css = css.replace(new RegExp(`(\\.theme-${mode} \\{[\\s\\S]*?)  --dusty-specks: .*\\n`), `$1  --dusty-specks: ${specks};\n`);
 }
 fs.writeFileSync(theme, css);
 console.log(`Wrote the grain into theme.css: ${(css.length / 1024).toFixed(1)} KB`);
