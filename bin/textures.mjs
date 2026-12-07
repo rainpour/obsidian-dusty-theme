@@ -14,7 +14,7 @@ function grain([r, g, b], strength) {
 
 const modes = {
   light: { sand: grain([130, 98, 52], 0.5) },
-  dark: { sand: grain([120, 98, 66], 0.16) }
+  dark: { sand: grain([173, 144, 96], 0.19) }
 };
 
 let css = fs.readFileSync(theme, 'utf8');
