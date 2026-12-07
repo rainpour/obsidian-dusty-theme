@@ -43,8 +43,9 @@ body {
   --inline-title-weight: 600;
 }
 
-/* Old paper by day. */
-.theme-light {
+/* Old paper by day, on mobile too where Obsidian sets its own. */
+.theme-light,
+.is-mobile.theme-light {
   --color-base-00: #f4efe6;
   --color-base-05: #f0eadf;
   --color-base-10: #ebe4d7;
@@ -80,8 +81,9 @@ body {
   --dusty-sand: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27180%27%20height%3D%27180%27%3E%3Cfilter%20id%3D%27n%27%20x%3D%270%27%20y%3D%270%27%20width%3D%27100%25%27%20height%3D%27100%25%27%3E%3CfeTurbulence%20type%3D%27fractalNoise%27%20baseFrequency%3D%270.85%27%20numOctaves%3D%272%27%20seed%3D%273%27%20stitchTiles%3D%27stitch%27%2F%3E%3CfeColorMatrix%20values%3D%270%200%200%200%200.5098039215686274%200%200%200%200%200.3843137254901961%200%200%200%200%200.20392156862745098%201%200%200%200%20-0.5%27%2F%3E%3C%2Ffilter%3E%3Crect%20width%3D%27100%25%27%20height%3D%27100%25%27%20filter%3D%27url(%23n)%27%2F%3E%3C%2Fsvg%3E");
 }
 
-/* An attic by lamplight at night. */
-.theme-dark {
+/* An attic by lamplight at night, on mobile too where Obsidian's would be black. */
+.theme-dark,
+.is-mobile.theme-dark {
   --color-base-00: #1e1b18;
   --color-base-05: #211e1a;
   --color-base-10: #25211d;
@@ -159,6 +161,16 @@ body.dusty-plain-headings {
 .markdown-rendered hr,
 .cm-line.hr {
   --hr-color: color-mix(in srgb, var(--dusty-ochre) 45%, transparent);
+}
+
+/* Callouts read like notes pencilled in the margin and plain ones in ochre. */
+body {
+  --callout-default: var(--color-yellow);
+}
+
+.callout {
+  background-color: color-mix(in srgb, var(--callout-color) 6%, transparent);
+  border-left: 2px solid color-mix(in srgb, var(--callout-color) 55%, transparent);
 }
 
 /* Ticked tasks are done and swept, faded and struck through. */

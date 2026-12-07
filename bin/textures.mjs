@@ -19,7 +19,7 @@ const modes = {
 
 let css = fs.readFileSync(theme, 'utf8');
 for (const [mode, { sand }] of Object.entries(modes)) {
-  css = css.replace(new RegExp(`(\\.theme-${mode} \\{[\\s\\S]*?)  --dusty-sand: .*\\n`), `$1  --dusty-sand: ${sand};\n`);
+  css = css.replace(new RegExp(`(\\.is-mobile\\.theme-${mode} \\{[\\s\\S]*?)  --dusty-sand: .*\\n`), `$1  --dusty-sand: ${sand};\n`);
 }
 fs.writeFileSync(theme, css);
 console.log(`Wrote the grain into theme.css: ${(css.length / 1024).toFixed(1)} KB`);
