@@ -1,11 +1,11 @@
 # Dusty
 
-An Obsidian theme of old paper and specks of dust where what you reach for comes clean.
+An Obsidian theme of old paper and fine sand where what you reach for comes clean.
 
 ![Dusty in light and dark](docs/screenshot.png)
 
 - **Old paper by day and an attic by lamplight at night.** Warm light and dark modes with an ochre accent.
-- **Specks of dust settle on every pane.**
+- **Fine sand settles on every pane.**
 - **What you don't reach for fades.** Ribbon icons and tabs and the status bar fade a little and come clean when you hover or use them.
 - **Headings set like an old book's** in a serif.
 
@@ -17,13 +17,13 @@ Dusty is made for [Dusty](https://github.com/rainpour/obsidian-dusty), the plugi
 
 With the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin you can turn off:
 
-- **Clean pages:** the specks of dust.
+- **Clean pages:** the sand.
 - **Crisp interface:** the fading of icons and tabs.
 - **Plain headings:** the serif headings.
 
 ## Development
 
-The dust is an SVG data URI in `theme.css`. Change them in `bin/textures.mjs` then write them in with:
+The sand is an SVG data URI in `theme.css`. Change them in `bin/textures.mjs` then write them in with:
 
 ```sh
 node bin/textures.mjs
